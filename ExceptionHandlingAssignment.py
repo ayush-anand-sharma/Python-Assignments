@@ -6,7 +6,7 @@
 
 # # Incorrect program (Syntax Error)
 # # Missing closing bracket
-# # print("Hello World"
+# # print("Hello World")
 # # Corrected program
 # print("Hello World")
 # # Output:
