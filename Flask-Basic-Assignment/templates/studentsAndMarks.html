@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Report</title>
+</head>
+<body>
+
+    <h1>The Students With Marks Are Listed Below:</h1>
+
+    {% for i, j in marks.items() %}
+
+        <h3>Student Name: {{ i }}</h3>
+        <p>Marks: {{ j }}</p>
+
+        {% if j >= 40 %}
+            <p>Result: Pass</p>
+        {% else %}
+            <p>Result: Fail</p>
+        {% endif %}
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>

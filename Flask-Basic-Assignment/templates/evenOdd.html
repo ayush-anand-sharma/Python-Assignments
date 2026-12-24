@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even or Odd</title>
+</head>
+<body>
+    <h1>Your Selected Number is : {{ num }}</h1>
+    {% if num % 2 == 0 %}
+    <h3>The Number Is Even</h3>
+    {% else %}
+    <h3>The Number Is Odd</h3>
+    {% endif %}
+</body>
+</html>
